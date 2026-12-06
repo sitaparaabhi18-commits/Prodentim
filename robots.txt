@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://prodentim-m6ne.vercel.app/sitemap.xml
